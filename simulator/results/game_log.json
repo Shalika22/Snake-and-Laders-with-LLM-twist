@@ -1,0 +1,838 @@
+{
+  "winner": 1,
+  "turns": 56,
+  "moves_by_player": [
+    28,
+    28
+  ],
+  "final_positions": [
+    53,
+    100
+  ],
+  "lead_changes": 9,
+  "dice_sequence": [
+    6,
+    6,
+    1,
+    6,
+    4,
+    2,
+    3,
+    1,
+    3,
+    1,
+    6,
+    2,
+    6,
+    5,
+    6,
+    1,
+    4,
+    1,
+    6,
+    2,
+    1,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    3,
+    3,
+    6,
+    1,
+    4,
+    1,
+    5,
+    5,
+    1,
+    4,
+    6,
+    5,
+    6,
+    3,
+    3,
+    5,
+    5,
+    4,
+    6,
+    1,
+    4,
+    5,
+    4,
+    6,
+    2,
+    1,
+    5,
+    3,
+    4
+  ],
+  "detailed_history": [
+    {
+      "turn": 0,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 1 to 7"
+      ],
+      "positions": [
+        7,
+        1
+      ]
+    },
+    {
+      "turn": 1,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 1 to 7"
+      ],
+      "positions": [
+        7,
+        7
+      ]
+    },
+    {
+      "turn": 2,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 7 to 8"
+      ],
+      "positions": [
+        8,
+        7
+      ]
+    },
+    {
+      "turn": 3,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 7 to 13"
+      ],
+      "positions": [
+        8,
+        13
+      ]
+    },
+    {
+      "turn": 4,
+      "player": 0,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 8 to 12"
+      ],
+      "positions": [
+        12,
+        13
+      ]
+    },
+    {
+      "turn": 5,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 13 to 26",
+        "Ladder! Moved from 15 to 26"
+      ],
+      "positions": [
+        12,
+        26
+      ]
+    },
+    {
+      "turn": 6,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 12 to 26",
+        "Ladder! Moved from 15 to 26"
+      ],
+      "positions": [
+        26,
+        26
+      ]
+    },
+    {
+      "turn": 7,
+      "player": 1,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 26 to 27"
+      ],
+      "positions": [
+        26,
+        27
+      ]
+    },
+    {
+      "turn": 8,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 26 to 29"
+      ],
+      "positions": [
+        29,
+        27
+      ]
+    },
+    {
+      "turn": 9,
+      "player": 1,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 27 to 48",
+        "Ladder! Moved from 28 to 48"
+      ],
+      "positions": [
+        29,
+        48
+      ]
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 29 to 35"
+      ],
+      "positions": [
+        35,
+        48
+      ]
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 48 to 50"
+      ],
+      "positions": [
+        35,
+        50
+      ]
+    },
+    {
+      "turn": 12,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 35 to 41"
+      ],
+      "positions": [
+        41,
+        50
+      ]
+    },
+    {
+      "turn": 13,
+      "player": 1,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 50 to 55",
+        "Snake! Moved from 55 to 38"
+      ],
+      "positions": [
+        41,
+        38
+      ]
+    },
+    {
+      "turn": 14,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 41 to 47"
+      ],
+      "positions": [
+        47,
+        38
+      ]
+    },
+    {
+      "turn": 15,
+      "player": 1,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 38 to 39"
+      ],
+      "positions": [
+        47,
+        39
+      ]
+    },
+    {
+      "turn": 16,
+      "player": 0,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 47 to 67",
+        "Ladder! Moved from 51 to 67"
+      ],
+      "positions": [
+        67,
+        39
+      ]
+    },
+    {
+      "turn": 17,
+      "player": 1,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 39 to 40"
+      ],
+      "positions": [
+        67,
+        40
+      ]
+    },
+    {
+      "turn": 18,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 67 to 73"
+      ],
+      "positions": [
+        73,
+        40
+      ]
+    },
+    {
+      "turn": 19,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 40 to 42",
+        "Snake! Moved from 42 to 17"
+      ],
+      "positions": [
+        73,
+        17
+      ]
+    },
+    {
+      "turn": 20,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 73 to 74"
+      ],
+      "positions": [
+        74,
+        17
+      ]
+    },
+    {
+      "turn": 21,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 17 to 19"
+      ],
+      "positions": [
+        74,
+        19
+      ]
+    },
+    {
+      "turn": 22,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 74 to 77"
+      ],
+      "positions": [
+        77,
+        19
+      ]
+    },
+    {
+      "turn": 23,
+      "player": 1,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 19 to 23"
+      ],
+      "positions": [
+        77,
+        23
+      ]
+    },
+    {
+      "turn": 24,
+      "player": 0,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 77 to 79"
+      ],
+      "positions": [
+        79,
+        23
+      ]
+    },
+    {
+      "turn": 25,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 23 to 25"
+      ],
+      "positions": [
+        79,
+        25
+      ]
+    },
+    {
+      "turn": 26,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 79 to 82",
+        "Snake! Moved from 82 to 60"
+      ],
+      "positions": [
+        60,
+        25
+      ]
+    },
+    {
+      "turn": 27,
+      "player": 1,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 25 to 48",
+        "Ladder! Moved from 28 to 48"
+      ],
+      "positions": [
+        60,
+        48
+      ]
+    },
+    {
+      "turn": 28,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 60 to 81",
+        "Ladder! Moved from 63 to 81"
+      ],
+      "positions": [
+        81,
+        48
+      ]
+    },
+    {
+      "turn": 29,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 48 to 54"
+      ],
+      "positions": [
+        81,
+        54
+      ]
+    },
+    {
+      "turn": 30,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 81 to 82",
+        "Snake! Moved from 82 to 60"
+      ],
+      "positions": [
+        60,
+        54
+      ]
+    },
+    {
+      "turn": 31,
+      "player": 1,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 54 to 58"
+      ],
+      "positions": [
+        60,
+        58
+      ]
+    },
+    {
+      "turn": 32,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 60 to 61"
+      ],
+      "positions": [
+        61,
+        58
+      ]
+    },
+    {
+      "turn": 33,
+      "player": 1,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 58 to 81",
+        "Ladder! Moved from 63 to 81"
+      ],
+      "positions": [
+        61,
+        81
+      ]
+    },
+    {
+      "turn": 34,
+      "player": 0,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 61 to 66"
+      ],
+      "positions": [
+        66,
+        81
+      ]
+    },
+    {
+      "turn": 35,
+      "player": 1,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 81 to 82",
+        "Snake! Moved from 82 to 60"
+      ],
+      "positions": [
+        66,
+        60
+      ]
+    },
+    {
+      "turn": 36,
+      "player": 0,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 66 to 70"
+      ],
+      "positions": [
+        70,
+        60
+      ]
+    },
+    {
+      "turn": 37,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 60 to 66"
+      ],
+      "positions": [
+        70,
+        66
+      ]
+    },
+    {
+      "turn": 38,
+      "player": 0,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 70 to 75"
+      ],
+      "positions": [
+        75,
+        66
+      ]
+    },
+    {
+      "turn": 39,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 66 to 72"
+      ],
+      "positions": [
+        75,
+        72
+      ]
+    },
+    {
+      "turn": 40,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 75 to 78"
+      ],
+      "positions": [
+        78,
+        72
+      ]
+    },
+    {
+      "turn": 41,
+      "player": 1,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 72 to 75"
+      ],
+      "positions": [
+        78,
+        75
+      ]
+    },
+    {
+      "turn": 42,
+      "player": 0,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 78 to 83"
+      ],
+      "positions": [
+        83,
+        75
+      ]
+    },
+    {
+      "turn": 43,
+      "player": 1,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 75 to 80"
+      ],
+      "positions": [
+        83,
+        80
+      ]
+    },
+    {
+      "turn": 44,
+      "player": 0,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 83 to 87",
+        "Snake! Moved from 87 to 54"
+      ],
+      "positions": [
+        54,
+        80
+      ]
+    },
+    {
+      "turn": 45,
+      "player": 1,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 80 to 86"
+      ],
+      "positions": [
+        54,
+        86
+      ]
+    },
+    {
+      "turn": 46,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 54 to 55",
+        "Snake! Moved from 55 to 38"
+      ],
+      "positions": [
+        38,
+        86
+      ]
+    },
+    {
+      "turn": 47,
+      "player": 1,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 86 to 90"
+      ],
+      "positions": [
+        38,
+        90
+      ]
+    },
+    {
+      "turn": 48,
+      "player": 0,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Moved from 38 to 43"
+      ],
+      "positions": [
+        43,
+        90
+      ]
+    },
+    {
+      "turn": 49,
+      "player": 1,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 90 to 94"
+      ],
+      "positions": [
+        43,
+        94
+      ]
+    },
+    {
+      "turn": 50,
+      "player": 0,
+      "dice": 6,
+      "events": [
+        "Rolled 6",
+        "Moved from 43 to 49"
+      ],
+      "positions": [
+        49,
+        94
+      ]
+    },
+    {
+      "turn": 51,
+      "player": 1,
+      "dice": 2,
+      "events": [
+        "Rolled 2",
+        "Moved from 94 to 96"
+      ],
+      "positions": [
+        49,
+        96
+      ]
+    },
+    {
+      "turn": 52,
+      "player": 0,
+      "dice": 1,
+      "events": [
+        "Rolled 1",
+        "Moved from 49 to 50"
+      ],
+      "positions": [
+        50,
+        96
+      ]
+    },
+    {
+      "turn": 53,
+      "player": 1,
+      "dice": 5,
+      "events": [
+        "Rolled 5",
+        "Stayed at 96 (Cannot exceed 100)"
+      ],
+      "positions": [
+        50,
+        96
+      ]
+    },
+    {
+      "turn": 54,
+      "player": 0,
+      "dice": 3,
+      "events": [
+        "Rolled 3",
+        "Moved from 50 to 53"
+      ],
+      "positions": [
+        53,
+        96
+      ]
+    },
+    {
+      "turn": 55,
+      "player": 1,
+      "dice": 4,
+      "events": [
+        "Rolled 4",
+        "Moved from 96 to 100",
+        "Player 1 wins!"
+      ],
+      "positions": [
+        53,
+        100
+      ]
+    }
+  ],
+  "board_config": {
+    "snakes": {
+      "98": 13,
+      "87": 54,
+      "82": 60,
+      "76": 49,
+      "65": 34,
+      "55": 38,
+      "42": 17
+    },
+    "ladders": {
+      "4": 56,
+      "9": 31,
+      "15": 26,
+      "21": 42,
+      "28": 48,
+      "36": 57,
+      "51": 67,
+      "63": 81
+    },
+    "special_squares": {}
+  }
+}
